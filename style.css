@@ -1,0 +1,499 @@
+
+/* General page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F7F3;
+    color: #263B35;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: white;
+}
+
+.logo h1 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263B35;
+    margin-left: 25px;
+}
+
+/* Hero section */
+
+.hero {
+    background-color: #EAE7DF;
+    padding: 100px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.primary-btn {
+    background-color: #263B35;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #263B35;
+    color: #263B35;
+}
+
+/* About section */
+
+.about {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+/* Feature cards */
+
+.features {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.feature-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    flex: 1;
+    border: 1px solid #E5E3DC;
+}
+
+/* Footer */
+
+footer {
+    background-color: #263B35;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+/* Account options section */
+
+.account-options {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.account-options h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.account-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Rounded square cards */
+
+.account-card {
+    width: 260px;
+    height: 240px;
+    border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.account-card:hover {
+    transform: translateY(-6px);
+}
+
+.account-card h3 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.account-card p {
+    font-size: 15px;
+}
+
+/* Login card */
+
+.login-card {
+    background-color: #263B35;
+    color: white;
+}
+
+/* Register card */
+
+.register-card {
+    background-color: #D8CDBB;
+    color: #263B35;
+}
+
+
+/* Login page */
+
+.login-container {
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.login-container h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.login-container > p {
+    margin-bottom: 25px;
+    color: #65766D;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.login-container label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.login-container input {
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #D8D8D0;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.login-container button {
+    padding: 15px;
+    background-color: #263B35;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #3B574D;
+}
+
+.login-container a {
+    color: #263B35;
+    font-weight: bold;
+}
+
+.error-message {
+    color: #B42318;
+    background-color: #FEE4E2;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* DASHBOARD */
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px;
+}
+
+.dashboard-welcome {
+    background-color: #F7F5F0;
+    padding: 60px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+.dashboard-welcome h2 {
+    font-size: 38px;
+    color: #263B35;
+    margin-bottom: 15px;
+}
+
+.dashboard-welcome p {
+    color: #263B35;
+    font-size: 18px;
+}
+
+.dashboard-options {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.dashboard-card {
+    flex: 1;
+    min-height: 220px;
+    padding: 35px;
+    border-radius: 25px;
+    background-color: #263B35;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    background-color: #38564B;
+}
+
+.dashboard-card h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    font-size: 16px;
+    color: #E8E5DC;
+}
+
+@media (max-width: 700px) {
+    .dashboard-options {
+        flex-direction: column;
+    }
+
+    .dashboard-welcome {
+        padding: 30px;
+    }
+}
+
+
+/* BOOKS PAGE */
+
+.books-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.books-heading {
+    background-color: #F7F5F0;
+    padding: 45px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.books-heading h2 {
+    color: #263B35;
+    font-size: 38px;
+}
+
+.search-form {
+    background-color: #F7F5F0;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.search-form input,
+.search-form select {
+    padding: 14px;
+    border: 1px solid #D8D2C7;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-form button {
+    background-color: #263B35;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.book-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.book-results > h2 {
+    grid-column: 1 / -1;
+}
+
+.book-card {
+    background-color: #F7F5F0;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.book-card h3 {
+    color: #263B35;
+}
+
+.available {
+    color: #287A50;
+    font-weight: bold;
+}
+
+.unavailable {
+    color: #A13D35;
+    font-weight: bold;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.pagination a {
+    color: #263B35;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* RESERVATION PAGE */
+
+.reservation-container {
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: #F7F5F0;
+    border-radius: 20px;
+}
+
+.book-card button {
+    background-color: #263B35;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.book-card button:hover {
+    background-color: #38564B;
+}
+
+/* MY RESERVATIONS PAGE */
+
+.reservations-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.reservations-heading {
+    background-color: #F7F5F0;
+    padding: 45px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.reservations-heading h2 {
+    color: #263B35;
+    font-size: 38px;
+}
+
+.reservation-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.reservation-card {
+    background-color: #F7F5F0;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.reservation-card h3 {
+    color: #263B35;
+}
+
+.reservation-card button {
+    background-color: #263B35;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.reservation-card button:hover {
+    background-color: #38564B;
+}
+
+/* SUCCESS MESSAGE */
+
+.success-message {
+    background-color: #E5F2E9;
+    color: #287A50;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
